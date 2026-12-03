@@ -1,0 +1,8 @@
+title: infra 搬砖
+lang: zh-CN
+defaults:
+  - scope:
+      type: posts
+      path: ""
+    values:
+      layout: post
